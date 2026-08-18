@@ -4,7 +4,7 @@
 
 ### Watch an AI team ship a feature — kanban moving, log streaming, story points burning down
 
-**[🔴 LIVE DEMO](https://glm53-devteam.vercel.app)** · **[📖 The real sprint it replays](https://github.com/romangalaxys10-spec/glm53-3d-penthouse-virtual-tour)**
+**[🔴 LIVE DEMO](https://glm53-devteam-simulator.vercel.app)** · **[📖 The real sprint it replays](https://github.com/romangalaxys10-spec/glm53-3d-penthouse-virtual-tour)**
 
 *Built with GLM-5.3 by a Z.ai Ambassador.*
 

@@ -1,0 +1,84 @@
+[
+ {
+  "id": "FEAT-001",
+  "title": "Lighting presets engine (golden/day/night)",
+  "status": "done",
+  "points": 5,
+  "agent": "Coder",
+  "commit": "0b4b053",
+  "notes": "smoothstep lerp rig, four-light rig + fog"
+ },
+ {
+  "id": "FEAT-002",
+  "title": "Photo mode screenshot engine",
+  "status": "done",
+  "points": 3,
+  "agent": "Coder",
+  "commit": "0b4b053",
+  "notes": "DPR-2 readPixels pipeline, zero deps"
+ },
+ {
+  "id": "FEAT-003",
+  "title": "Crosshair furniture dossiers",
+  "status": "done",
+  "points": 5,
+  "agent": "Coder",
+  "commit": "0b4b053",
+  "notes": "raycaster + DOM card split"
+ },
+ {
+  "id": "FEAT-004",
+  "title": "FPS monitor + adaptive quality",
+  "status": "done",
+  "points": 3,
+  "agent": "Coder",
+  "commit": "0b4b053",
+  " demospecnotes": "<30fps 4s watchdog",
+  "notes": "<30fps 4s watchdog"
+ },
+ {
+  "id": "CHORE-005",
+  "title": "Monorepo restructure: apps/glm53 + apps/gemini37",
+  "status": "done",
+  "points": 8,
+  "agent": "Coder",
+  "commit": "4729708",
+  "notes": "101 files moved, root vercel.json + .gitignore"
+ },
+ {
+  "id": "BUG-006",
+  "title": "npm Invalid Version: 24 broken sharp optional entries",
+  "status": "done",
+  "points": 5,
+  "agent": "Reviewer",
+  "commit": "2c12edb",
+  "notes": "surgical lockfile repair, both apps"
+ },
+ {
+  "id": "BUG-007",
+  "title": "Vercel build: remove output:standalone + cp hacks",
+  "status": "done",
+  "points": 3,
+  "agent": "Coder",
+  "commit": "d42144c/3b91d49",
+  "notes": "plain next build/start"
+ },
+ {
+  "id": "REVIEW-008",
+  "title": "README: engineering story rewrite",
+  "status": "done",
+  "points": 3,
+  "agent": "Reviewer",
+  "commit": "1720669",
+  "notes": "plan/design/build/think/optimize/delight table"
+ },
+ {
+  "id": "DOCS-009",
+  "title": "ARCHITECTURE.md + DEMO-GUIDE.md",
+  "status": "done",
+  "points": 2,
+  "agent": "QA",
+  "commit": "d79d122",
+  "notes": "code-verified numbers throughout"
+ }
+]
